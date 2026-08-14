@@ -1,0 +1,38 @@
+MIGUEL VALVASSORI COMERCIAL — YAMADIESEL
+
+Esta versão mantém a mesma lógica do app do Afonso:
+- Ciclo de 4 semanas
+- Contas A/B/C
+- Radar de prioridade
+- Segmentos comerciais
+- Mapa de frota
+- Gatilhos de compra
+- Pipeline
+- Follow-ups
+- Metas semanais
+- Backup local
+
+PUBLICAR NO GITHUB PAGES
+1. Crie um repositório para o app do Miguel.
+2. Extraia este ZIP.
+3. Envie todos os arquivos para a raiz do repositório.
+4. GitHub > Settings > Pages.
+5. Build and deployment > Deploy from a branch.
+6. Branch main / root.
+7. Salve e aguarde o endereço do GitHub Pages.
+
+IPHONE
+Safari > abrir o endereço > Compartilhar > Adicionar à Tela de Início.
+
+IMPORTANTE
+Os dados ficam salvos localmente no aparelho/navegador.
+Use Exportar backup regularmente.
+
+DIVISÃO INICIAL
+Semana 1 — Maringá / Norte Central
+Semana 2 — Paranavaí / Loanda / Noroeste
+Semana 3 — Umuarama / Cianorte / Guaíra
+Semana 4 — Campo Mourão / Vale do Ivaí
+
+A cidade pode ser digitada manualmente, então uma cidade que não esteja na lista sugerida
+ainda pode ser cadastrada normalmente.
